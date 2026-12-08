@@ -12,7 +12,7 @@ Personal study notes, projects, practice questions, and preparation resources.
 
 | Certification | Focus | Status | Start here | Badge |
 | --- | --- | --- | --- | --- |
-| [AI-103](#ai-103) | Azure AI apps and agents | **Certification completed**; materials available | [Learning paths](#ai-103-course-structure) and [practice papers](#ai-103-full-length-practice-test-papers) | <a href="https://learn.microsoft.com/en-us/users/pramodsingla-8568/credentials/certification/azure-ai-apps-and-agents-developer-associate?tab=credentials-tab"><img src="https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-associate-badge.svg?branch=main" alt="AI-103 Microsoft Certified Associate badge" width="70"></a> |
+| [AI-103](#ai-103) | Azure AI apps and agents | **Certification completed**; materials available | [Learning paths](#ai-103-course-structure) and [practice papers](./AI-103/test-papers/) | <a href="https://learn.microsoft.com/en-us/users/pramodsingla-8568/credentials/certification/azure-ai-apps-and-agents-developer-associate?tab=credentials-tab"><img src="https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-associate-badge.svg?branch=main" alt="AI-103 Microsoft Certified Associate badge" width="70"></a> |
 | [DP-600](#dp-600) | Microsoft Fabric analytics | Started | [Study guide and resources](./DP-600/notes/dp-600-study-guide.md) | |
 | [DP-700](#dp-700) | Microsoft Fabric data engineering | Started | [Study guide and resources](./DP-700/notes/dp-700-study-guide.md) | |
 | [DP-420](#dp-420) | Azure Cosmos DB and AI applications | Not started | [Enrollment and study guide](./DP-420/notes/dp-420-study-guide.md) | |
@@ -23,11 +23,6 @@ Started collections are incomplete and under active development.
 ## AI-103
 
 **Microsoft Certified: Azure AI Apps and Agents Developer Associate**
-
-> **My recommendation: AI-103 is a must-have certification for data and AI engineers working with Azure.** It broadens understanding of Azure AI services and helps inform architecture decisions for AI apps and agents. This is my recommendation, not an official requirement for these roles.
-
-**Status:** Certification completed; notes, projects, and practice materials available.
-The four numbered learning-path folders, [key learnings](./AI-103/key%20learnings/ai-103-key-learnings.md), and [test papers](./AI-103/test-papers/) are under [AI-103](./AI-103/).
 
 <div align="center">
 
@@ -50,6 +45,8 @@ The four numbered learning-path folders, [key learnings](./AI-103/key%20learning
 
 I've been using Microsoft Foundry (formerly Azure AI Foundry),the Azure Cosmos DB toolkit, and Foundry IQ (Azure AI Search) to build agents. I chose this certification to broaden my understanding of Azure AI services, discover features I haven't explored, and make better architectural decisions when building code-first AI solutions..
 
+> **My recommendation: AI-103 is a must-have certification for data and AI engineers working with Azure.** It broadens understanding of Azure AI services and helps inform architecture decisions for AI apps and agents. This is my recommendation, not an official requirement for these roles.
+
 ### My AI-103 Study Approach
 
 I'll work through the official Microsoft Learn content to solidify my understanding, build small projects where needed, and test my knowledge with the practice questions in this repo. I'll keep the content concise and relevant.
@@ -68,22 +65,6 @@ The AI-103 course has **4 learning paths** with **34 modules total**:
 *My Priority reflects my current learning focus, not exam weight: 1 = lowest, 5 = highest. Ratings can change as I progress.*
 
 My notes, projects, and topic-specific question banks cover all four learning paths, with paths 1 and 2 remaining my core focus. This is a personal study choice, not a claim that the supporting paths are unimportant for the exam.
-
-### AI-103 Key Learnings
-
-[Key learnings: Generative AI and Agents](./AI-103/key%20learnings/ai-103-key-learnings.md) collects takeaways from studying AI-103. The current key learnings belong to AI-103, not DP-420, DP-600, or DP-700.
-
-### AI-103 Full-Length Practice Test Papers
-
-**All current test papers and practice question banks in this repository are for AI-103 only, not DP-420, DP-600, or DP-700.**
-
-[Full-length case-based question papers](./AI-103/test-papers/) cover topics across AI-103.
-
-- [Case-based practice paper](./AI-103/test-papers/ai-103-case-based-test-paper-01.html).
-- [60-question full practice test](./AI-103/test-papers/ai-103-full-practice-test.html): 45 standalone scenarios, 8 direct questions, and one final case study with 7 questions. Includes hidden answers and explanations.
-- [60-question focused practice paper](./AI-103/test-papers/ai-103-ocr-search-evaluation-practice-test.html): OCR, evaluation, Azure AI Search, built-in skills and agent tools/function calling, and OpenAI endpoints. Mostly scenarios, with one final 7-question case study and explained answers.
-
-**The AI-103 practice questions in this repository are AI-generated**, not official Microsoft exam questions. They may contain errors; verify answers against current Microsoft Learn documentation.
 
 ### 🎓 My AI-103 Certification Reflections
 
