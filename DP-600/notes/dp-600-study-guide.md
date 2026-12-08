@@ -4,6 +4,10 @@
 
 DP-600 covers **Implementing Analytics Solutions Using Microsoft Fabric**. Use the current official objectives to focus your preparation.
 
+## Topic notes
+
+- [Copilot: schema reduction and answer variability](./copilot-schema-reduction.md)
+
 ## Six-step preparation plan
 
 | Step | Action | Resource |
