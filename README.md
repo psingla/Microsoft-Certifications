@@ -12,13 +12,13 @@ Personal study notes, projects, practice questions, and preparation resources.
 
 | Certification | Focus | Status | Start here | Badge |
 | --- | --- | --- | --- | --- |
-| [AI-103](#ai-103) | Azure AI apps and agents | Certification completed; materials available | [Learning paths](#ai-103-course-structure) and [practice papers](#ai-103-full-length-practice-test-papers) | <a href="https://learn.microsoft.com/en-us/users/pramodsingla-8568/credentials/certification/azure-ai-apps-and-agents-developer-associate?tab=credentials-tab"><img src="https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-associate-badge.svg?branch=main" alt="AI-103 Microsoft Certified Associate badge" width="70"></a> |
-| [DP-420](#dp-420) | Azure Cosmos DB and AI applications | **WIP** | [Enrollment and study guide](./DP-420/notes/dp-420-study-guide.md) | |
-| [DP-600](#dp-600) | Microsoft Fabric analytics | **WIP** | [Study guide and resources](./DP-600/notes/dp-600-study-guide.md) | |
-| [DP-700](#dp-700) | Microsoft Fabric data engineering | **WIP** | [Study guide and resources](./DP-700/notes/dp-700-study-guide.md) | |
+| [AI-103](#ai-103) | Azure AI apps and agents | **Certification completed**; materials available | [Learning paths](#ai-103-course-structure) and [practice papers](#ai-103-full-length-practice-test-papers) | <a href="https://learn.microsoft.com/en-us/users/pramodsingla-8568/credentials/certification/azure-ai-apps-and-agents-developer-associate?tab=credentials-tab"><img src="https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-associate-badge.svg?branch=main" alt="AI-103 Microsoft Certified Associate badge" width="70"></a> |
+| [DP-600](#dp-600) | Microsoft Fabric analytics | Started | [Study guide and resources](./DP-600/notes/dp-600-study-guide.md) | |
+| [DP-700](#dp-700) | Microsoft Fabric data engineering | Started | [Study guide and resources](./DP-700/notes/dp-700-study-guide.md) | |
+| [DP-420](#dp-420) | Azure Cosmos DB and AI applications | Not started | [Enrollment and study guide](./DP-420/notes/dp-420-study-guide.md) | |
 
 Each certification has its own section below. [Shared resources](#shared-resources) apply across certifications.
-WIP collections are incomplete and under active development.
+Started collections are incomplete and under active development.
 
 ## AI-103
 
@@ -105,9 +105,9 @@ The [official Microsoft certification resources](https://learn.microsoft.com/en-
 
 </div>
 
-**Status: WIP** — study notes and resources are being added.
+**Status: Not started**
 
-**Why I'm studying it:** Deepen my Cosmos DB knowledge to understand where custom
+**Why I plan to study it:** Deepen my Cosmos DB knowledge to understand where custom
 Cosmos DB-based agent memory fits alongside Foundry Agent Service's managed
 Memory capability and retrieval-based approaches, and understand the Cosmos DB
 toolkit better. Custom memory and retrieval can work together.
@@ -120,7 +120,7 @@ toolkit better. Custom memory and retrieval can work together.
 
 **Implementing Analytics Solutions Using Microsoft Fabric**
 
-**Status: WIP** — study notes and resources are being added.
+**Status: Started** — study notes and resources are being added.
 
 This collection covers preparation for DP-600, focused on Microsoft Fabric analytics.
 
@@ -132,7 +132,7 @@ This collection covers preparation for DP-600, focused on Microsoft Fabric analy
 
 **Implementing Data Engineering Solutions Using Microsoft Fabric**
 
-**Status: WIP** — study notes and resources are being added.
+**Status: Started** — study notes and resources are being added.
 
 This collection covers preparation for DP-700, focused on Microsoft Fabric data engineering.
 
