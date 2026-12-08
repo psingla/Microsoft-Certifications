@@ -41,10 +41,6 @@ Started collections are incomplete and under active development.
 
 </div>
 
-### My AI-103 Study Approach
-
-I'll work through the official Microsoft Learn content to solidify my understanding, build small projects where needed, and test my knowledge with the practice questions in this repo. I'll keep the content concise and relevant.
-
 ### AI-103 Course Structure
 
 The AI-103 course has **4 learning paths** with **34 modules total**:
@@ -57,6 +53,8 @@ The AI-103 course has **4 learning paths** with **34 modules total**:
 | [4. Extract insights from visual data on Azure](https://learn.microsoft.com/en-us/training/paths/insight-visual-data/) | [Notes and projects](./AI-103/4.%20Extract%20insights%20from%20visual%20data%20on%20Azure/) | [Question bank](./AI-103/4.%20Extract%20insights%20from%20visual%20data%20on%20Azure/questions/) | 20–30% | **3/5 — Supporting knowledge** |
 
 ### 🎓 My AI-103 Certification Reflections
+
+I combined official Microsoft Learn content with small hands-on projects and practice questions to reinforce my understanding and identify gaps. I kept my notes concise and focused on concepts I could apply.
 
 > **My recommendation: AI-103 is a must-have certification for data and AI engineers working with Azure.** It broadens understanding of Azure AI services and helps inform architecture decisions for AI apps and agents. This is my recommendation, not an official requirement for these roles.
 
