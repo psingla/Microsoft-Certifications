@@ -20,9 +20,9 @@ Personal study notes, projects, practice questions, and preparation resources.
 Each certification has its own section below. [Shared resources](#shared-resources) apply across certifications.
 Started collections are incomplete and under active development.
 
-## AI-103
+<a id="ai-103"></a>
 
-**Microsoft Certified: Azure AI Apps and Agents Developer Associate**
+## AI-103 - Microsoft Certified: Azure AI Apps and Agents Developer Associate
 
 <div align="center">
 
@@ -37,13 +37,9 @@ Started collections are incomplete and under active development.
 [![Azure AI Foundry](https://img.shields.io/badge/Azure_AI_Foundry-Foundry_Portal-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)](https://ai.azure.com)
 [![Microsoft Learn Badge](https://img.shields.io/badge/Microsoft_Learn-Badge-0078D4?style=for-the-badge&logo=microsoftlearn&logoColor=white)](https://learn.microsoft.com/en-us/users/pramodsingla-8568/credentials/certification/azure-ai-apps-and-agents-developer-associate?tab=credentials-tab)
 
-**Pass exam (score ≥700) + build production-grade AI agent skills**
-
 </div>
 
 ### AI-103 Course Structure
-
-The AI-103 course has **4 learning paths** with **34 modules total**:
 
 | Official Learning Path | My Learnings | Practice Questions | Weight | My Priority (1–5) |
 |------------------------|--------------|--------------------|--------|-------------------|
