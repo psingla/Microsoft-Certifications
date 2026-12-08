@@ -41,12 +41,6 @@ Started collections are incomplete and under active development.
 
 </div>
 
-### Why I Chose AI-103
-
-I've been using Microsoft Foundry (formerly Azure AI Foundry),the Azure Cosmos DB toolkit, and Foundry IQ (Azure AI Search) to build agents. I chose this certification to broaden my understanding of Azure AI services, discover features I haven't explored, and make better architectural decisions when building code-first AI solutions..
-
-> **My recommendation: AI-103 is a must-have certification for data and AI engineers working with Azure.** It broadens understanding of Azure AI services and helps inform architecture decisions for AI apps and agents. This is my recommendation, not an official requirement for these roles.
-
 ### My AI-103 Study Approach
 
 I'll work through the official Microsoft Learn content to solidify my understanding, build small projects where needed, and test my knowledge with the practice questions in this repo. I'll keep the content concise and relevant.
@@ -62,11 +56,9 @@ The AI-103 course has **4 learning paths** with **34 modules total**:
 | [3. Develop natural language solutions in Azure](https://learn.microsoft.com/en-us/training/paths/develop-language-solutions-azure-ai/) | [Notes and projects](./AI-103/3.%20Develop%20natural%20language%20solutions%20in%20Azure/) | [Question bank](./AI-103/3.%20Develop%20natural%20language%20solutions%20in%20Azure/questions/) | 10–15% | **3/5 — Supporting knowledge** |
 | [4. Extract insights from visual data on Azure](https://learn.microsoft.com/en-us/training/paths/insight-visual-data/) | [Notes and projects](./AI-103/4.%20Extract%20insights%20from%20visual%20data%20on%20Azure/) | [Question bank](./AI-103/4.%20Extract%20insights%20from%20visual%20data%20on%20Azure/questions/) | 20–30% | **3/5 — Supporting knowledge** |
 
-*My Priority reflects my current learning focus, not exam weight: 1 = lowest, 5 = highest. Ratings can change as I progress.*
-
-My notes, projects, and topic-specific question banks cover all four learning paths, with paths 1 and 2 remaining my core focus. This is a personal study choice, not a claim that the supporting paths are unimportant for the exam.
-
 ### 🎓 My AI-103 Certification Reflections
+
+> **My recommendation: AI-103 is a must-have certification for data and AI engineers working with Azure.** It broadens understanding of Azure AI services and helps inform architecture decisions for AI apps and agents. This is my recommendation, not an official requirement for these roles.
 
 [Completing AI-103](https://learn.microsoft.com/en-us/users/pramodsingla-8568/credentials/certification/azure-ai-apps-and-agents-developer-associate?tab=credentials-tab) improved my understanding of the Microsoft services available for building AI agents. I do not use all of them in my day-to-day work, but learning about them gave me more options to consider before implementing custom solutions and filled several gaps in my knowledge.
 
