@@ -59,7 +59,7 @@
 - The main throughput benefit comes from running independent requests concurrently, for example with `asyncio.gather()`. Awaiting requests one by one is still sequential.
 - Limit concurrency to respect rate limits and quota; more simultaneous requests are not always better.
 
-The [async example](../project/asynch.py) and [simple chat example](../project/simplechat.py) read `AZURE_OPENAI_BASE_URL` from the local environment. Set it to the full Azure OpenAI API base URL (including `/openai/v1/`); do not commit its real value.
+The [async example](../projects/asynch.py) and [simple chat example](../projects/simplechat.py) read `AZURE_OPENAI_BASE_URL` from the local environment. Set it to the full Azure OpenAI API base URL (including `/openai/v1/`); do not commit its real value.
 
 ## Sources
 

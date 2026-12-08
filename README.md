@@ -27,7 +27,7 @@ WIP collections are incomplete and under active development.
 > **My recommendation: AI-103 is a must-have certification for data and AI engineers working with Azure.** It broadens understanding of Azure AI services and helps inform architecture decisions for AI apps and agents. This is my recommendation, not an official requirement for these roles.
 
 **Status:** Certification completed; notes, projects, and practice materials available.
-The four numbered learning-path folders, [key learnings](./key%20learnings/key-learnings.md), and [test papers](./test-papers/) belong to AI-103.
+The four numbered learning-path folders, [key learnings](./AI-103/key%20learnings/ai-103-key-learnings.md), and [test papers](./AI-103/test-papers/) are under [AI-103](./AI-103/).
 
 <div align="center">
 
@@ -60,10 +60,10 @@ The AI-103 course has **4 learning paths** with **34 modules total**:
 
 | Official Learning Path | My Learnings | Practice Questions | Weight | My Priority (1–5) |
 |------------------------|--------------|--------------------|--------|-------------------|
-| [1. Develop generative AI apps in Azure](https://learn.microsoft.com/en-us/training/paths/develop-generative-ai-apps/) | [Notes and projects](./1.%20Develop%20generative%20AI%20apps%20in%20Azure/) | [Question bank](./1.%20Develop%20generative%20AI%20apps%20in%20Azure/questions/) | 30–35% | **5/5 — Core focus** |
-| [2. Develop AI agents on Azure](https://learn.microsoft.com/en-us/training/paths/develop-ai-agents-azure/) | [Notes and projects](./2.%20Develop%20AI%20agents%20on%20Azure/) | [Question bank](https://github.com/psingla/Microsoft-Azure-AI-103-Certification/tree/main/2.%20Develop%20AI%20agents%20on%20Azure/questions) | 30–35% | **5/5 — Core focus** |
-| [3. Develop natural language solutions in Azure](https://learn.microsoft.com/en-us/training/paths/develop-language-solutions-azure-ai/) | [Notes and projects](https://github.com/psingla/Microsoft-Azure-AI-103-Certification/tree/main/3.%20Develop%20natural%20language%20solutions%20in%20Azure) | [Question bank](https://github.com/psingla/Microsoft-Azure-AI-103-Certification/tree/main/3.%20Develop%20natural%20language%20solutions%20in%20Azure/questions) | 10–15% | **3/5 — Supporting knowledge** |
-| [4. Extract insights from visual data on Azure](https://learn.microsoft.com/en-us/training/paths/insight-visual-data/) | [Notes and projects](https://github.com/psingla/Microsoft-Azure-AI-103-Certification/tree/main/4.%20Extract%20insights%20from%20visual%20data%20on%20Azure) | [Question bank](https://github.com/psingla/Microsoft-Azure-AI-103-Certification/tree/main/4.%20Extract%20insights%20from%20visual%20data%20on%20Azure/questions) | 20–30% | **3/5 — Supporting knowledge** |
+| [1. Develop generative AI apps in Azure](https://learn.microsoft.com/en-us/training/paths/develop-generative-ai-apps/) | [Notes and projects](./AI-103/1.%20Develop%20generative%20AI%20apps%20in%20Azure/) | [Question bank](./AI-103/1.%20Develop%20generative%20AI%20apps%20in%20Azure/questions/) | 30–35% | **5/5 — Core focus** |
+| [2. Develop AI agents on Azure](https://learn.microsoft.com/en-us/training/paths/develop-ai-agents-azure/) | [Notes and projects](./AI-103/2.%20Develop%20AI%20agents%20on%20Azure/) | [Question bank](./AI-103/2.%20Develop%20AI%20agents%20on%20Azure/questions/) | 30–35% | **5/5 — Core focus** |
+| [3. Develop natural language solutions in Azure](https://learn.microsoft.com/en-us/training/paths/develop-language-solutions-azure-ai/) | [Notes and projects](./AI-103/3.%20Develop%20natural%20language%20solutions%20in%20Azure/) | [Question bank](./AI-103/3.%20Develop%20natural%20language%20solutions%20in%20Azure/questions/) | 10–15% | **3/5 — Supporting knowledge** |
+| [4. Extract insights from visual data on Azure](https://learn.microsoft.com/en-us/training/paths/insight-visual-data/) | [Notes and projects](./AI-103/4.%20Extract%20insights%20from%20visual%20data%20on%20Azure/) | [Question bank](./AI-103/4.%20Extract%20insights%20from%20visual%20data%20on%20Azure/questions/) | 20–30% | **3/5 — Supporting knowledge** |
 
 *My Priority reflects my current learning focus, not exam weight: 1 = lowest, 5 = highest. Ratings can change as I progress.*
 
@@ -71,16 +71,17 @@ My notes, projects, and topic-specific question banks cover all four learning pa
 
 ### AI-103 Key Learnings
 
-[Key learnings: Generative AI and Agents](./key%20learnings/key-learnings.md) collects takeaways from studying AI-103. The current key learnings belong to AI-103, not DP-420, DP-600, or DP-700.
+[Key learnings: Generative AI and Agents](./AI-103/key%20learnings/ai-103-key-learnings.md) collects takeaways from studying AI-103. The current key learnings belong to AI-103, not DP-420, DP-600, or DP-700.
 
 ### AI-103 Full-Length Practice Test Papers
 
 **All current test papers and practice question banks in this repository are for AI-103 only, not DP-420, DP-600, or DP-700.**
 
-[Full-length case-based question papers](./test-papers/) cover topics across AI-103.
+[Full-length case-based question papers](./AI-103/test-papers/) cover topics across AI-103.
 
-- [60-question full practice test](./test-papers/ai-103-full-practice-test.html): 45 standalone scenarios, 8 direct questions, and one final case study with 7 questions. Includes hidden answers and explanations.
-- [60-question focused practice paper](./test-papers/ai-103-ocr-search-evaluation-practice-test.html): OCR, evaluation, Azure AI Search, built-in skills and agent tools/function calling, and OpenAI endpoints. Mostly scenarios, with one final 7-question case study and explained answers.
+- [Case-based practice paper](./AI-103/test-papers/ai-103-case-based-test-paper-01.html).
+- [60-question full practice test](./AI-103/test-papers/ai-103-full-practice-test.html): 45 standalone scenarios, 8 direct questions, and one final case study with 7 questions. Includes hidden answers and explanations.
+- [60-question focused practice paper](./AI-103/test-papers/ai-103-ocr-search-evaluation-practice-test.html): OCR, evaluation, Azure AI Search, built-in skills and agent tools/function calling, and OpenAI endpoints. Mostly scenarios, with one final 7-question case study and explained answers.
 
 **The AI-103 practice questions in this repository are AI-generated**, not official Microsoft exam questions. They may contain errors; verify answers against current Microsoft Learn documentation.
 

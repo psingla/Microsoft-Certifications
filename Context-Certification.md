@@ -2,7 +2,7 @@
 
 > **Purpose:** A selective revision companion, not another full set of notes. Keep what helps choose, implement, troubleshoot, or secure an exam scenario.
 > **Verified against:** [Official AI-103 study guide](https://learn.microsoft.com/credentials/certifications/resources/study-guides/ai-103), accessed 2026-10-04.
-> **Related:** [Full exam objectives](https://learn.microsoft.com/credentials/certifications/resources/study-guides/ai-103) | [SDK and endpoint notes](./notes/Develop%20generative%20AI%20apps%20in%20Azure/foundry-endpoints-mental-note.md)
+> **Related:** [Full exam objectives](https://learn.microsoft.com/credentials/certifications/resources/study-guides/ai-103) | [SDK and endpoint notes](./AI-103/1.%20Develop%20generative%20AI%20apps%20in%20Azure/notes/foundry-endpoints-mental-note.md)
 > **Study order:** Priorities -> architecture -> connections -> retrieval -> agents -> other modalities -> evaluation and operations -> troubleshooting.
 
 ## 1. Priorities, Not Predictions
@@ -53,7 +53,7 @@ Planning plus generative AI/agents account for **55-65%** of the published weigh
 
 > Exam insight: Know how to read and complete client/credential/model-call patterns. Do not rely on claims that SDK implementation details cannot appear on the exam.
 
-For the SDK comparison, client setup, and Responses API, read the [SDK and endpoint notes](./notes/Develop%20generative%20AI%20apps%20in%20Azure/foundry-endpoints-mental-note.md), then continue below.
+For the SDK comparison, client setup, and Responses API, read the [SDK and endpoint notes](./AI-103/1.%20Develop%20generative%20AI%20apps%20in%20Azure/notes/foundry-endpoints-mental-note.md), then continue below.
 
 ## 4. Must Know: Retrieval and Extraction End to End
 

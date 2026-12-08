@@ -42,7 +42,7 @@ Use this split when a custom adapter is needed. Otherwise, consider supported di
 - Managed hosting and autoscaling are not exclusive to FAS; ACA provides both.
 - Neither platform removes responsibility for authorization, tool safety, evaluation, or application correctness.
 
-Related: [MAF](microsoft-agent-framework.md) | [Publishing and legacy-model caveats](agent-publishing.md) | [Teams + Foundry architecture](../../architecture/teams-foundry-agent-architecture.html).
+Related: [MAF](microsoft-agent-framework.md) | [Publishing and legacy-model caveats](agent-publishing.md) | [Teams + Foundry architecture](../../../architecture/teams-foundry-agent-architecture.html).
 
 Sources: [Foundry hosted agents](https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/hosted-agents) | [Azure Container Apps overview](https://learn.microsoft.com/en-us/azure/container-apps/overview).
 

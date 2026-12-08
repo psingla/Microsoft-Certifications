@@ -140,7 +140,7 @@ Details: [Agent publishing](../2.%20Develop%20AI%20agents%20on%20Azure/notes/age
 
 **Teams is the interface; MAF defines agent behavior; Foundry Agent Service hosts the agent.**
 
-![Custom Teams adapter connecting Teams through Azure Bot Service to a Foundry-hosted MAF agent, with streaming responses, isolated conversation state, model access, and optional tools or retrieval.](../architecture/teams-foundry-agent-architecture.svg)
+![Custom Teams adapter connecting Teams through Azure Bot Service to a Foundry-hosted MAF agent, with streaming responses, isolated conversation state, model access, and optional tools or retrieval.](../../architecture/teams-foundry-agent-architecture.svg)
 
 This example uses a **custom Teams adapter**: requests travel left to right; streamed answers return right to left. Blue arrows show requests, green arrows show responses, and dashed lines show conversation-state mapping.
 
@@ -148,7 +148,7 @@ This example uses a **custom Teams adapter**: requests travel left to right; str
 - **Two streaming legs:** Foundry streams to the adapter; the adapter separately sends Teams streaming messages. Backend streaming alone does not guarantee progressive text in Teams.
 - **Simpler alternative:** publish directly through Foundry's managed Teams integration when a custom adapter is unnecessary; verify the end-to-end streaming experience.
 
-[Open the full architecture page, implementation constraints, and official references](../architecture/teams-foundry-agent-architecture.html).
+[Open the full architecture page, implementation constraints, and official references](../../architecture/teams-foundry-agent-architecture.html).
 
 ### The whole idea to remember
 
