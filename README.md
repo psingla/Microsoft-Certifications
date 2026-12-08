@@ -10,12 +10,12 @@ Personal study notes, projects, practice questions, and preparation resources.
 
 ## Certification Index
 
-| Certification | Focus | Status | Start here |
-| --- | --- | --- | --- |
-| [AI-103](#ai-103) | Azure AI apps and agents | Certification completed; materials available | [Learning paths](#ai-103-course-structure) and [practice papers](#ai-103-full-length-practice-test-papers) |
-| [DP-420](#dp-420) | Azure Cosmos DB and AI applications | **WIP** | [Enrollment and study guide](./DP-420/notes/dp-420-study-guide.md) |
-| [DP-600](#dp-600) | Microsoft Fabric analytics | **WIP** | [Study guide and resources](./DP-600/notes/dp-600-study-guide.md) |
-| [DP-700](#dp-700) | Microsoft Fabric data engineering | **WIP** | [Study guide and resources](./DP-700/notes/dp-700-study-guide.md) |
+| Certification | Focus | Status | Start here | Badge |
+| --- | --- | --- | --- | --- |
+| [AI-103](#ai-103) | Azure AI apps and agents | Certification completed; materials available | [Learning paths](#ai-103-course-structure) and [practice papers](#ai-103-full-length-practice-test-papers) | <a href="https://learn.microsoft.com/en-us/users/pramodsingla-8568/credentials/certification/azure-ai-apps-and-agents-developer-associate?tab=credentials-tab"><img src="https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-associate-badge.svg?branch=main" alt="AI-103 Microsoft Certified Associate badge" width="70"></a> |
+| [DP-420](#dp-420) | Azure Cosmos DB and AI applications | **WIP** | [Enrollment and study guide](./DP-420/notes/dp-420-study-guide.md) | |
+| [DP-600](#dp-600) | Microsoft Fabric analytics | **WIP** | [Study guide and resources](./DP-600/notes/dp-600-study-guide.md) | |
+| [DP-700](#dp-700) | Microsoft Fabric data engineering | **WIP** | [Study guide and resources](./DP-700/notes/dp-700-study-guide.md) | |
 
 Each certification has its own section below. [Shared resources](#shared-resources) apply across certifications.
 WIP collections are incomplete and under active development.
